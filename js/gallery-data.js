@@ -1,0 +1,8 @@
+var PHOTOS=[
+{"set": "research", "src": "assets/research/setup.jpg", "category": "Apparatus", "caption": "Jet plate and solar air heater test set-up (Fig. 3). Source: Srivastav, Maithani & Sharma, Renewable Energy 227, 2024. https://doi.org/10.1016/j.renene.2024.120588"},
+{"set": "research", "src": "assets/research/temperature.jpg", "category": "Simulation", "caption": "CFD absorber plate temperatures at Re 18,000 (a) and 3,000 (b), jet angle 85° (Fig. 8). Source: Srivastav, Maithani & Sharma, Renewable Energy 227, 2024. https://doi.org/10.1016/j.renene.2024.120588"},
+{"set": "research", "src": "assets/research/velocity.jpg", "category": "Simulation", "caption": "CFD jet velocity profiles: front, side and isometric views (Fig. 10). Source: Srivastav, Maithani & Sharma, Renewable Energy 227, 2024. https://doi.org/10.1016/j.renene.2024.120588"},
+{"set": "research", "src": "assets/research/profiles.jpg", "category": "Design", "caption": "Submerged jet profiles and dimensions (Fig. 1). Source: Srivastav, Maithani & Sharma, Experimental Heat Transfer, 2024. https://doi.org/10.1080/08916152.2024.2391803"},
+{"set": "research", "src": "assets/research/thpp.jpg", "category": "Results", "caption": "Thermo-hydraulic performance compared with other studies (Fig. 16, journal pre-proof). Source: Srivastav, Maithani & Sharma, Renewable Energy, 121699. https://doi.org/10.1016/j.renene.2024.121699"},
+{"set": "research", "src": "assets/research/optimisation.jpg", "category": "Results", "caption": "Thermo-hydraulic efficiency against Re and temperature rise parameter (Figs. 13 and 14). Source: Srivastav, Maithani & Sharma, Experimental Heat Transfer 39(2). https://doi.org/10.1080/08916152.2025.2464566"},
+];

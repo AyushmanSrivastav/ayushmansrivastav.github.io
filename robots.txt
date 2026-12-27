@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayushmansrivastav.github.io/sitemap.xml

@@ -1,0 +1,6 @@
+const M=id=>document.getElementById(id);
+function list(){M('mlist').replaceChildren(...PHOTOS.map((p,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent='Remove';b.onclick=()=>{PHOTOS.splice(i,1);refresh()};li.append(p.set+' / '+p.category+': '+p.caption.slice(0,70)+' ',b);return li}))}
+function refresh(){list();if(window.renderGallery)renderGallery()}
+M('mfile').onchange=async e=>{let n=0;for(const f of e.target.files){try{const im=await createImageBitmap(f),k=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);PHOTOS.push({set:M('mset').value,category:M('mcat').value||'Other',caption:M('mcap').value||f.name,src:c.toDataURL('image/jpeg',.82)});n++}catch(x){}}M('mmsg').textContent=n+' of '+e.target.files.length+' added. Download the file to keep them.';e.target.value='';refresh()};
+M('mdown').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['var PHOTOS='+JSON.stringify(PHOTOS)+';'],{type:'text/javascript'}));a.download='gallery-data.js';a.click()};
+list();

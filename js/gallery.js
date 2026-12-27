@@ -1,0 +1,6 @@
+function renderGallery(){for(const b of document.querySelectorAll("[data-f]"))b.replaceChildren();
+
+for(const set of ['personal','research']){const items=PHOTOS.filter(p=>p.set===set),box=document.getElementById(set),bar=document.querySelector(`[data-f="${set}"]`);
+const show=c=>{box.replaceChildren(...items.filter(p=>!c||p.category===c).map(p=>{const f=document.createElement('figure'),b=document.createElement('button'),i=new Image(),cap=document.createElement('figcaption');i.src=p.src;i.alt=p.caption;i.loading='lazy';cap.textContent=p.caption;b.append(i);b.onclick=()=>{const d=$('#box');d.querySelector('img').src=p.src;d.querySelector('img').alt=p.caption;d.querySelector('p').textContent=p.caption;d.showModal()};f.append(b,cap);return f}));if(!items.length)box.textContent='Photographs will be added soon.'};
+if(items.length)for(const c of ['',...new Set(items.map(p=>p.category))]){const b=document.createElement('button');b.textContent=c||'All';b.onclick=()=>show(c);bar.append(b)}show('')}}
+renderGallery();
